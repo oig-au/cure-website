@@ -6,10 +6,10 @@ body.ready{opacity:1}body.leaving{opacity:0;transition-duration:.25s}
 img{max-width:100%;height:auto;display:block}a{color:#d8b4fe}
 .wrap{max-width:1100px;margin:auto;padding:0 20px}
 #bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));z-index:60}
-.partners{background:var(--bg2);border-bottom:1px solid var(--ln)}
-.partners .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 20px}
-.lg{background:#fff;border-radius:18px;padding:8px 20px;transition:transform .3s}.lg:hover{transform:translateY(-3px) scale(1.04)}
-.lg img{height:78px;width:auto}
+.partners{background:var(--bg)}
+.partners .wrap{display:flex;justify-content:flex-start;align-items:center;gap:26px;padding:18px 20px 10px}
+.lg{transition:transform .3s}.lg+.lg{border-left:1px solid var(--ln);padding-left:26px}.lg:hover{transform:translateY(-3px) scale(1.04)}
+.lg img{height:100px;width:auto;filter:drop-shadow(0 0 8px rgba(190,150,255,.35))}
 .nav{position:sticky;top:0;z-index:50;background:rgba(21,10,46,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln);transition:background .3s}
 .nav.s{background:rgba(21,10,46,.96)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
@@ -74,7 +74,7 @@ footer{background:#0f0623;border-top:1px solid var(--ln);padding:50px 0 28px}
 @keyframes orb{to{transform:translate(60px,40px) scale(1.2)}}@keyframes mv{to{transform:translateX(-50%)}}
 @keyframes pl{0%,100%{box-shadow:0 0 0 0 rgba(232,121,249,.6)}50%{box-shadow:0 0 0 10px rgba(232,121,249,0)}}
 @media(max-width:800px){
-.lg img{height:54px}.lg{padding:6px 12px;border-radius:14px}
+.partners .wrap{gap:16px;padding:14px 20px 6px}.lg+.lg{padding-left:16px}.lg img{height:68px}
 .mb{display:block}nav{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:rgba(21,10,46,.98);padding:10px 20px 16px;border-bottom:1px solid var(--ln)}nav.o{display:flex}
 .hero{padding:44px 0 40px}.hero .wrap{grid-template-columns:1fr}.seal{order:-1;width:170px}
 .grid,.two,.ft,.dirs{grid-template-columns:1fr}section{padding:48px 0}
